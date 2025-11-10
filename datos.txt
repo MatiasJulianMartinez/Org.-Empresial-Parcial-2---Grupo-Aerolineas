@@ -1,0 +1,11 @@
+Escuela de Arte Multimedial Da Vinci
+CARRERA: Analista de Sistemas
+MATERIA: Organizacion Empresarial
+TRABAJO PRÁCTICO: Examen Parcial 2
+PROFESOR: Facundo Ivan Romero
+ALUMNO: Matias Julian Martinez , Agustin Cieutat, Leonardo Melgarejo, Juan Longarela, Manuel Rodriguez
+CUATRIMESTRE: 1er Cuatrimestre
+COMISIÓN: ACT1AV
+TURNO: Tarde
+FECHA DE ENTREGA: 10-11-2025
+URL DEL SITIO: https://astonishing-begonia-e99e90.netlify.app/

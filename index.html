@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aerolineas Argentinas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="img/logoicon.ico">
+</head>
+
+<body>
+  <header>
+     <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-4 fixed-top">
+      <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- LOGO -->
+        <a href="index.html" class="navbar-brand d-flex align-items-center">
+          <h1 id="logo" class="m-0">Aerolíneas Argentinas</h1>
+        </a>
+
+        <!-- BOTÓN HAMBURGUESA -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+          aria-label="Menú Aerolíneas Argentinas">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- LINKS -->
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav text-center">
+
+            <li class="nav-item px-2 py-2">
+              <a class="nav-link text-dark" href="index.html">Inicio</a>
+            </li>
+
+            <li class="nav-item px-2 py-2">
+              <a class="nav-link text-dark" href="#productos">Servicios</a>
+            </li>
+
+            <li class="nav-item px-2 py-2">
+              <a class="nav-link text-dark" href="#mas-brillos">Paquetes</a>
+            </li>
+
+            <!-- LOGIN CON ICONO Y DROPDOWN -->
+            <li class="nav-item dropdown px-2 py-2 text-lg-start text-center w-100 w-lg-auto">
+              <a class="nav-link text-dark dropdown-toggle d-flex align-items-center gap-1 justify-content-lg-start justify-content-center"
+                href="#" id="dropdownLogin" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fas fa-user"></i> Usuario
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownLogin">
+                <li><a class="dropdown-item" href="#contacto">Iniciar sesión</a></li>
+                <li><a class="dropdown-item" href="#contacto">Crear cuenta</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#about">Mis viajes</a></li>
+                <li><a class="dropdown-item" href="#about">Mi perfil</a></li>
+                <li><a class="dropdown-item text-danger" href="#about">Cerrar sesión</a></li>
+              </ul>
+            </li>
+
+            <!-- CARRITO CON ICONO -->
+            <li class="nav-item px-2 py-2 text-lg-start text-center w-100 w-lg-auto">
+              <a class="nav-link text-dark d-flex align-items-center gap-1 justify-content-lg-start justify-content-center"
+                href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                <i class="fas fa-shopping-cart"></i> Carrito
+              </a>
+            </li>
+
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+
+
+  </header>
+  <!-- FIN NAVBAR -->
+
+  <!-- CARRITO -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <h3 id="offcanvasRightLabel">Carrito</h3>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="display">
+        <img src="img/servicio1.png" class="img-thumbnail" alt="Servicio Upgrade a Premium">
+        <div>
+          <p class="titulo-carrito"><strong>Upgrade a Premium</strong></p>
+          <p class="titulo-carrito2 text-muted">Upgradea tu servicio de asiento.</p>
+          <p class="subtitulo-carrito"><strong>Asiento:</strong> 9 C</p>
+          <p class="subtitulo-carrito"><strong>Precio:</strong> $124.000 ARS</p>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="btn btn-outline-dark custom-padding ">Pagar</button>
+  </div>
+
+  <main>
+    <!-- CARRUSEL -->
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <!-- Imagen 1 -->
+        <div class="carousel-item active">
+          <picture>
+            <source media="(min-width: 769px)" srcset="./img/slide5.png">
+            <source media="(min-width: 601px) and (max-width: 768px)" srcset="./img/slide5.png">
+            <source media="(max-width: 600px)" srcset="./img/slide5.png">
+            <img src="./img/slide5.png" class="d-block w-100" alt="Imagen carrousel de Upgrade a Premium.">
+          </picture>
+        </div>
+
+        <!-- Imagen 2 -->
+        <div class="carousel-item">
+          <a href="https://www.aerolineas.com.ar/"
+            target="_blank" rel="noopener noreferrer">
+            <picture>
+              <source media="(min-width: 769px)" srcset="./img/slide6.png">
+              <source media="(min-width: 601px) and (max-width: 768px)" srcset="./img/slide6.png">
+              <source media="(max-width: 600px)" srcset="./img/slide6.png">
+              <img src="./img/slide6.png" class="d-block w-100" alt="Imagen carrousel de Servicio de Menu a bordo.">
+            </picture>
+          </a>
+        </div>
+
+        <!-- Imagen 3 -->
+        <div class="carousel-item">
+          <picture>
+            <source media="(min-width: 769px)" srcset="./img/slide7.png">
+            <source media="(min-width: 601px) and (max-width: 768px)" srcset="./img/slide7.png">
+            <source media="(max-width: 600px)" srcset="./img/slide7.png">
+            <img src="./img/slide7.png" class="d-block w-100" alt="Imagen carrousel de Transfer al hotel.">
+          </picture>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- FIN CARRUSEL -->
+
+<!-- MEJORÁ TU EXPERIENCIA DE VUELO -->
+<section id="about" class="py-5 py-lg-6">
+  <div class="container py-4">
+    <div class="row gy-lg-5 align-items-center">
+
+      <!-- Imagen -->
+      <div class="col-lg-6 order-0 order-lg-1 text-center">
+        <figure>
+          <img src="img/Flota.jpg" alt="Avión de Aerolíneas Argentinas" class="img-fluid rounded shadow-sm">
+        </figure>
+      </div>
+
+      <!-- Texto -->
+      <div class="col-lg-6 order-1 order-lg-0 text-center text-lg-start">
+        <div class="title pt-3 pb-3">
+          <h2 class="position-relative d-inline-block ms-4">Mejorá tu Experiencia de Vuelo</h2>
+        </div>
+        <p class="lead text-muted">
+          Disfrutá cada momento de tu viaje con Aerolíneas Argentinas. Descubrí nuevas formas de volar con mayor confort,
+          servicios personalizados y atención de primer nivel.
+        </p>
+        <p>
+          Elegí entre nuestras opciones de vuelo, agregá beneficios exclusivos y viví una experiencia única en cada
+          destino.
+        </p>
+        <a href="segundaVista.html#vuelos" class="btn btn-outline-primary mt-3 px-4 py-2">
+          Ver vuelos disponibles
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- FIN SECCIÓN EXPERIENCIA DE VUELO -->
+
+
+
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="py-5">
+      <div class="container-xl">
+        <div class="title pt-3 pb-3 mb-2 text-center">
+          <h2 class="position-relative d-inline-block ms-4">Servicios Disponibles</h2>
+        </div>
+        <div class="row justify-content-center g-4">
+
+          <!-- TARJETA 1 -->
+          <div class="col-12 col-sm-6 col-lg-3 d-flex">
+            <div class="card border-0 text-center shadow-sm flex-fill">
+              <div class="overflow-hidden">
+                <img src="img/servicio1.png" class="card-img-top img-hover" alt="Servicio de Upgrade a Premium"
+                  style="transition: transform 0.4s ease; cursor: pointer;"
+                  onmouseover="this.style.transform='scale(1.07)';" onmouseout="this.style.transform='scale(1)';"
+                  data-bs-toggle="modal" data-bs-target="#productModal1">
+              </div>
+              <div class="card-body p-4">
+                <div class="rating mb-2">
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                </div>
+                <h5 class="card-title">Upgrade a Premium</h5>
+                <p class="card-text text-muted mb-1">Upgradea tu servicio de asiento.</p>
+                <p class="card-text fw-bold text-secondary">$124.000 ARS</p>
+                <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal"
+                  data-bs-target="#productModal1">Comprar</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODAL TARJETA 1 – Upgrade a Premium -->
+          <div class="modal fade" id="productModal1" tabindex="-1" aria-labelledby="productModalLabel1"
+            aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+              <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                  <h5 class="modal-title fw-semibold" id="productModalLabel1">Upgrade a Premium</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center">
+                      <img src="img/servicio1.png" alt="Upgrade a Premium" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6">
+                      <h5 class="fw-bold text-uppercase mb-2">Upgrade a Premium</h5>
+                      <p class="text-muted mb-3">Disfrutá una experiencia superior con más espacio, confort y atención
+                        personalizada.</p>
+                      <p class="fw-bold text-secondary fs-6 mb-3">$124.000 ARS</p>
+                      <hr>
+                      <ul class="text-muted small ps-3 mb-0">
+                        <li>Asientos con más reclinación y espacio adicional</li>
+                        <li>Prioridad de check-in y embarque</li>
+                        <li>Acceso a sala VIP y una valija extra</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                  <button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-bs-toggle="modal"
+                    data-bs-target="#alertModal1">Agregar al carrito</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ALERTA 1 -->
+          <div class="modal fade" id="alertModal1" tabindex="-1" aria-labelledby="alertModalLabel1" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content text-center">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="alertModalLabel1">Añadido al Carrito</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="alert alert-primary m-0">El servicio de Upgrade a Premium ha sido añadido a tu carrito.
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TARJETA 2 -->
+          <div class="col-12 col-sm-6 col-lg-3 d-flex">
+            <div class="card border-0 text-center shadow-sm flex-fill">
+              <div class="overflow-hidden">
+                <img src="img/servicio2.png" class="card-img-top" alt="Servicio de Menu a bordo."
+                  style="transition: transform 0.4s ease; cursor: pointer;"
+                  onmouseover="this.style.transform='scale(1.07)';" onmouseout="this.style.transform='scale(1)';"
+                  data-bs-toggle="modal" data-bs-target="#productModal2">
+              </div>
+              <div class="card-body p-4">
+                <div class="rating mb-2">
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                </div>
+                <h5 class="card-title">Menu a Bordo</h5>
+                <p class="card-text text-muted mb-1">Servicio de menu a bordo de alta calidad.</p>
+                <p class="card-text fw-bold text-secondary">$124.200 ARS</p>
+                <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal"
+                  data-bs-target="#productModal2">Comprar</button>
+              </div>
+            </div>
+          </div>
+
+     
+          <!-- MODAL 2 – Menú a Bordo -->
+          <div class="modal fade" id="productModal2" tabindex="-1" aria-labelledby="productModalLabel2"
+            aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+              <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                  <h5 class="modal-title fw-semibold" id="productModalLabel2">Menú a Bordo</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center">
+                      <img src="img/servicio2.png" alt="Menú a Bordo" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6">
+                      <h5 class="fw-bold text-uppercase mb-2">Menú a Bordo</h5>
+                      <p class="text-muted mb-3">Degustá nuestro menú gourmet con opciones exclusivas y bebidas de
+                        cortesía.</p>
+                      <p class="fw-bold text-secondary fs-6 mb-3">$124.200 ARS</p>
+                      <hr>
+                      <ul class="text-muted small ps-3 mb-0">
+                        <li>Platos principales, postre y snack premium</li>
+                        <li>Bebidas calientes y frías incluidas</li>
+                        <li>Alternativas especiales (veg, sin TACC, etc.)</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                  <button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-bs-toggle="modal"
+                    data-bs-target="#alertModal2">Agregar al carrito</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ALERTA 2 -->
+          <div class="modal fade" id="alertModal2" tabindex="-1" aria-labelledby="alertModalLabel1" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content text-center">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="alertModalLabel2">Añadido al Carrito</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="alert alert-primary m-0">El servicio de Menu a Bordo ha sido añadido a tu carrito.
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- TARJETA 3 -->
+          <div class="col-12 col-sm-6 col-lg-3 d-flex">
+            <div class="card border-0 text-center shadow-sm flex-fill">
+              <div class="overflow-hidden">
+                <img src="img/servicio3.png" class="card-img-top" alt="Servicio de Hotel + Transfer"
+                  style="transition: transform 0.4s ease; cursor: pointer;"
+                  onmouseover="this.style.transform='scale(1.07)';" onmouseout="this.style.transform='scale(1)';"
+                  data-bs-toggle="modal" data-bs-target="#productModal3">
+              </div>
+              <div class="card-body p-4">
+                <div class="rating mb-2">
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                </div>
+                <h5 class="card-title">Hotel + Transfer</h5>
+                <p class="card-text text-muted mb-1">Combo de hotel y transfer en vuelos seleccionados.</p>
+                <p class="card-text fw-bold text-secondary">$79.000 ARS</p>
+                <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal"
+                  data-bs-target="#productModal3">Comprar</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODAL 3 – Hotel + Transfer -->
+          <div class="modal fade" id="productModal3" tabindex="-1" aria-labelledby="productModalLabel3"
+            aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+              <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                  <h5 class="modal-title fw-semibold" id="productModalLabel3">Hotel + Transfer</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center">
+                      <img src="img/servicio3.png" alt="Hotel y Transfer" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6">
+                      <h5 class="fw-bold text-uppercase mb-2">Hotel + Transfer</h5>
+                      <p class="text-muted mb-3">Alojate en hoteles seleccionados y disfrutá traslado directo desde el
+                        aeropuerto.</p>
+                      <p class="fw-bold text-secondary fs-6 mb-3">$79.000 ARS</p>
+                      <hr>
+                      <ul class="text-muted small ps-3 mb-0">
+                        <li>Hoteles asociados con tarifas preferenciales</li>
+                        <li>Transfer in/out coordinado con tu vuelo</li>
+                        <li>Atención 24/7 para cambios o imprevistos</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                  <button type="button" class="btn btn-primary"
+                    onclick="window.location.href='segundaVista.html#hotel'">
+                    Ver más
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- TARJETA 4 -->
+          <div class="col-12 col-sm-6 col-lg-3 d-flex">
+            <div class="card border-0 text-center shadow-sm flex-fill">
+              <div class="overflow-hidden">
+                <img src="img/servicio5.png" class="card-img-top" alt="Beneficios Club"
+                  style="transition: transform 0.4s ease; cursor: pointer;"
+                  onmouseover="this.style.transform='scale(1.07)';" onmouseout="this.style.transform='scale(1)';"
+                  data-bs-toggle="modal" data-bs-target="#productModal4">
+              </div>
+              <div class="card-body p-4">
+                <div class="rating mb-2">
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                  <span class="text-primary"><i class="fas fa-star"></i></span>
+                </div>
+                <h5 class="card-title">Beneficios Club</h5>
+                <p class="card-text text-muted mb-1">Conta con nuestros mejores beneficios de Club.</p>
+                <p class="card-text fw-bold text-secondary">$118.000 ARS</p>
+                <button type="button" class="btn btn-primary w-100" data-bs-toggle="modal"
+                  data-bs-target="#productModal4">Comprar</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- MODAL 4 – Beneficios Club -->
+          <div class="modal fade" id="productModal4" tabindex="-1" aria-labelledby="productModalLabel4"
+            aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+              <div class="modal-content border-0 shadow">
+                <div class="modal-header">
+                  <h5 class="modal-title fw-semibold" id="productModalLabel4">Beneficios Club</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                  <div class="row g-4 align-items-center">
+                    <div class="col-md-6 text-center">
+                      <img src="img/servicio5.png" alt="Beneficios Club" class="img-fluid rounded">
+                    </div>
+                    <div class="col-md-6">
+                      <h5 class="fw-bold text-uppercase mb-2">Beneficios Club</h5>
+                      <p class="text-muted mb-3">Accedé a experiencias preferenciales y ventajas únicas con nuestro
+                        programa de socios.</p>
+                      <p class="fw-bold text-secondary fs-6 mb-3">$118.000 ARS</p>
+                      <hr>
+                      <ul class="text-muted small ps-3 mb-0">
+                        <li>Prioridad en servicios y atenciones</li>
+                        <li>Descuentos y upgrades exclusivos</li>
+                        <li>Acumulación de puntos y canjes</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                  <button type="button" class="btn btn-primary"
+                    onclick="window.location.href='segundaVista.html#beneficios'">
+                    Ver más
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FIN PRODUCTOS -->
+
+    <!-- SECCIÓN Paquetes combinados con traslados -->
+    <section id="mas-brillos" class="my-5">
+      <div class="container text-center">
+        <h2>¡Paquetes combinados con <span class="id">traslados</span>!</h2>
+        <a href="https://www.aerolineas.com.ar/es-ar" target="_blank">
+          <div class="img-container">
+            <picture>
+              <!-- Desktop -->
+              <source media="(min-width: 769px) and (max-width: 1680px)" srcset="img/promocion4.jpg">
+              <!-- Ipad -->
+              <source media="(min-width: 601px) and (max-width: 768px)" srcset="img/promocion4.jpg">
+              <!-- Mobile -->
+              <source media="(max-width: 600px)" srcset="img/promocion4.jpg">
+              <img class="img-fluid" src="img/promocion4.jpg" alt="Paquetes combinados Aerolíneas Argentinas">
+            </picture>
+          </div>
+        </a>
+
+        <!-- Guía de Paquetes Combinados -->
+        <div class="description mt-4">
+          <p class="mt-5">Guía rápida de paquetes combinados de Aerolíneas Argentinas ✈️ Incluye:</p>
+
+          <div class="accordion accordion-flush" id="accordionCombosAA">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="combos-disponibles-heading">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#combos-disponibles" aria-expanded="false" aria-controls="combos-disponibles">
+                  <span>¿Qué paquetes combinados tenemos disponibles?</span>
+                </button>
+              </h2>
+              <div id="combos-disponibles" class="accordion-collapse collapse"
+                aria-labelledby="combos-disponibles-heading" data-bs-parent="#accordionCombosAA">
+                <div class="accordion-body text-start">
+                  <ul class="mt-2">
+                    <li><strong>Vuelo + Hotel:</strong> alojamientos seleccionados con tarifas preferenciales.</li>
+                    <li><strong>Vuelo + Transfer:</strong> traslado in/out coordinado con tu horario de vuelo.</li>
+                    <li><strong>Vuelo + Hotel + Transfer:</strong> solución completa puerta a puerta.</li>
+                    <li><strong>Extras opcionales:</strong> early check-in o late check-out (según disponibilidad).</li>
+                  </ul>
+                  <p class="text-muted small mb-0 mt-3">La oferta puede variar por destino, fechas y disponibilidad de
+                    partners.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="combos-gestion-heading">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#combos-gestion" aria-expanded="false" aria-controls="combos-gestion">
+                  <span>¿Cómo gestionar mi paquete combinado?</span>
+                </button>
+              </h2>
+              <div id="combos-gestion" class="accordion-collapse collapse" aria-labelledby="combos-gestion-heading"
+                data-bs-parent="#accordionCombosAA">
+                <div class="accordion-body text-start">
+                  <ol class="mt-2">
+                    <li>Elegí destino y fechas, y seleccioná el tipo de paquete.</li>
+                    <li>Completá los datos de pasajeros y preferencias (hotel, horarios, transfer).</li>
+                    <li>Confirmá el pago y recibí tus <em>e-tickets</em> y vouchers por correo electrónico.</li>
+                    <li>Desde <strong>“Administrar tu reserva”</strong> podés modificar o consultar tu paquete.</li>
+                  </ol>
+                  <p class="text-muted small mb-0 mt-3">Cambios y cancelaciones sujetos a políticas del paquete y de
+                    cada proveedor.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="combos-precios-heading">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                  data-bs-target="#combos-precios" aria-expanded="false" aria-controls="combos-precios">
+                  <span>Información de precios de paquetes</span>
+                </button>
+              </h2>
+              <div id="combos-precios" class="accordion-collapse collapse" aria-labelledby="combos-precios-heading"
+                data-bs-parent="#accordionCombosAA">
+                <div class="accordion-body text-start">
+                  <ul class="mt-2">
+                    <li>El precio depende de <strong>fecha, destino, categoría del hotel</strong> y
+                      <strong>ocupación</strong>.
+                    </li>
+                    <li>Incluye impuestos y tasas; algunos cargos locales pueden abonarse en el destino.</li>
+                    <li><strong>Descuentos AR Plus</strong> aplican en promociones o campañas vigentes.</li>
+                  </ul>
+                  <p class="mb-2">Valores orientativos:</p>
+                  <ul class="mb-0">
+                    <li><strong>Vuelo + Hotel</strong> desde <strong>$79.000 ARS</strong>.</li>
+                    <li><strong>Vuelo + Hotel + Transfer</strong> desde <strong>$99.000 ARS</strong>.</li>
+                  </ul>
+                  <p class="text-muted small mt-2 mb-0">Los valores son referenciales; el total final se muestra antes
+                    del pago.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Información adicional -->
+        <div class="additional-info mt-4">
+          <h4>Información Adicional</h4>
+          <p>
+            Consultá condiciones, disponibilidad y requisitos actualizados en
+            <a href="https://www.aerolineas.com.ar/es-ar" target="_blank" class="id">
+              aerolineas.com.ar
+            </a>
+            (sección Servicios / Paquetes Combinados / Administrar tu reserva).
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- FIN SECCIÓN -->
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="bg-light-blue">
+      <div>
+        <div class="row">
+          <div class="col-12">
+            <div class="title pt-3 pb-3 mb-2 text-center">
+              <h2 class="position-relative d-inline-block ms-4">Contactanos</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form action="#" method="post" enctype="multipart/form-data" class="row g-3 w-100 mx-auto">
+        <div class="col-md-6">
+          <label for="inputName" class="form-label">Nombre</label>
+          <input type="text" placeholder="Nombre" class="form-control border-radius-0" id="inputName" name="inputName"
+            required>
+        </div>
+        <div class="col-md-6">
+          <label for="inputLastName" class="form-label">Apellido</label>
+          <input type="text" placeholder="Apellido" class="form-control" id="inputLastName" name="inputLastName"
+            required>
+        </div>
+        <div class="col-12">
+          <label for="inputEmail" class="form-label">Correo electrónico</label>
+          <input type="email" placeholder="CorreoElectronico@gmail.com" class="form-control" id="inputEmail"
+            name="inputEmail" required>
+        </div>
+        <div class="col-md-12">
+          <label for="inputTel" class="form-label">Número de teléfono</label>
+          <input type="tel" placeholder="Teléfono" class="form-control" id="inputTel" name="inputTel" required>
+        </div>
+        <div class="col-md-12 textarea">
+          <label for="inputMessage" class="form-label">Mensaje</label>
+          <textarea class="p-2" name="inputMessage" id="inputMessage" cols="30" rows="10"
+            placeholder="Escribe tu mensaje" required></textarea>
+        </div>
+
+        <div class="col-12">
+          <div class="form-check">
+            <label class="form-check-label" for="gridCheck">
+              Acepto recibir notificaciones de vuelos.
+            </label>
+            <input class="form-check-input" type="checkbox" id="gridCheck" name="gridCheck">
+          </div>
+        </div>
+        <div class="col-12 d-flex justify-content-center">
+          <input type="submit" class="btnform  w-100" value="Enviar">
+        </div>
+      </form>
+    </section>
+    <!-- FIN CONTACTO -->
+  </main>
+
+
+
+  <!-- FOOTER -->
+  <footer class="bg-white text-dark text-center text-md-start py-4 border-top">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-md-4 mb-3 mb-md-0 text-center text-md-start">
+          <p class="mb-0">@ Aerolíneas <span class="id">Argentinas 2025</span></p>
+        </div>
+
+        <!-- Centro (redes sociales) -->
+        <div class="col-md-4 mb-3 mb-md-0 d-flex justify-content-center">
+          <a href="https://www.facebook.com/aerolineas.argentinas/" class="btn rounded-3 mx-2 px-3 py-2">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://x.com/Aerolineas_AR" class="btn mx-3 px-3 py-2">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/aerolineas_argentinas/" class="btn rounded-3 mx-2 px-3 py-2">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+
+
+        <div class="col-md-4 text-center text-md-end">
+          <p class="mb-1">aerolineas@gmail.com</p>
+          <p class="mb-1">1194-234232</p>
+          <a href="#" class="text-dark text-decoration-none fw-semibold">Trabajá con nosotros</a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- FIN FOOTER -->
+
+  <!-- BOOTSTRAP JS -->
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  <script src="https://kit.fontawesome.com/xxxxxxxxxx.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

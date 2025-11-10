@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aerolineas Argentinas</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="img/logoicon.ico">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-4 fixed-top">
+      <div class="container d-flex justify-content-between align-items-center">
+
+        <!-- LOGO -->
+        <a href="index.html" class="navbar-brand d-flex align-items-center">
+          <h1 id="logo" class="m-0">Aerolíneas Argentinas</h1>
+        </a>
+
+        <!-- BOTÓN HAMBURGUESA -->
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+          aria-label="Menú Aerolíneas Argentinas">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- LINKS -->
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+          <ul class="navbar-nav text-center">
+
+            <li class="nav-item px-2 py-2">
+              <a class="nav-link text-dark" href="index.html">Inicio</a>
+            </li>
+
+
+            <!-- LOGIN CON ICONO Y DROPDOWN -->
+            <li class="nav-item dropdown px-2 py-2 text-lg-start text-center w-100 w-lg-auto">
+              <a class="nav-link text-dark dropdown-toggle d-flex align-items-center gap-1 justify-content-lg-start justify-content-center"
+                href="#" id="dropdownLogin" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="fas fa-user"></i> Usuario
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownLogin">
+                <li><a class="dropdown-item" href="#contacto">Iniciar sesión</a></li>
+                <li><a class="dropdown-item" href="#contacto">Crear cuenta</a></li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="#about">Mis viajes</a></li>
+                <li><a class="dropdown-item" href="#about">Mi perfil</a></li>
+                <li><a class="dropdown-item text-danger" href="#about">Cerrar sesión</a></li>
+              </ul>
+            </li>
+
+            <!-- CARRITO CON ICONO -->
+            <li class="nav-item px-2 py-2 text-lg-start text-center w-100 w-lg-auto">
+              <a class="nav-link text-dark d-flex align-items-center gap-1 justify-content-lg-start justify-content-center"
+                href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+                <i class="fas fa-shopping-cart"></i> Carrito
+              </a>
+            </li>
+
+
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+
+
+  </header>
+  <!-- FIN NAVBAR -->
+
+  <!-- CARRITO -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+    <div class="offcanvas-header">
+      <h2 id="offcanvasRightLabel">Carrito</h2>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="display">
+        <img src="img/servicio1.png" class="img-thumbnail" alt="Servicio Upgrade a Premium">
+        <div>
+          <p class="titulo-carrito"><strong>Upgrade a Premium</strong></p>
+          <p class="titulo-carrito2 text-muted">Upgradea tu servicio de asiento.</p>
+          <p class="subtitulo-carrito"><strong>Asiento:</strong> 9 C</p>
+          <p class="subtitulo-carrito"><strong>Precio:</strong> $124.000 ARS</p>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="btn btn-outline-dark custom-padding ">Pagar</button>
+  </div>
+
+  <main>
+    <!-- VUELOS DISPONIBLES -->
+    <section id="vuelos" class="py-5">
+      <div class="container">
+        <div class="title pt-3 pb-3 mb-2 text-center">
+          <h2 class="position-relative d-inline-block ms-4">Vuelos disponibles</h2>
+        </div>
+
+        <!-- Filtros -->
+        <div class="card shadow-sm mb-4">
+          <div class="card-body">
+            <div class="d-flex flex-wrap justify-content-center align-items-center gap-2">
+
+              <select class="form-select w-25">
+                <option selected>Partida</option>
+                <option value="LAX">Los Ángeles (LAX)</option>
+                <option value="MAD">Madrid (MAD)</option>
+                <option value="MIA">Miami (MIA)</option>
+                <option value="ROM">Roma (FCO)</option>
+              </select>
+
+              <select class="form-select w-25">
+                <option selected>Destino</option>
+                <option value="LAX">Los Ángeles (LAX)</option>
+                <option value="MAD">Madrid (MAD)</option>
+                <option value="MIA">Miami (MIA)</option>
+                <option value="ROM">Roma (FCO)</option>
+              </select>
+
+              <input type="date" class="form-control w-25">
+
+              <button class="btn btn-primary w-25">Buscar</button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Card vuelo 1 -->
+        <div class="card shadow-sm mb-4">
+          <div class="ratio ratio-21x9">
+            <img src="img/vuelo3.jpeg" class="w-100 h-100 object-fit-cover" alt="Vuelo a Madrid">
+          </div>
+          <div class="bg-light border-top p-3 text-center">
+            <h5 class="mb-1">Vuelo a Madrid</h5>
+            <p class="mb-0 text-muted">Salida EZE • Menú a bordo • Transfer opcional al hotel</p>
+          </div>
+        </div>
+
+
+        <!-- Card vuelo 2 -->
+        <div class="card shadow-sm mb-4">
+          <div class="ratio ratio-21x9">
+            <img src="img/vuelo2.webp" class="w-100 h-100 object-fit-cover" alt="Vuelo a Los Ángeles">
+          </div>
+          <div class="bg-light border-top p-3 text-center">
+            <h5 class="mb-1">Vuelo a Los Ángeles</h5>
+            <p class="mb-0 text-muted">Salida EZE • Equipaje incluido • Opción Upgrade a Premium disponible
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ASIENTOS DISPONIBLES -->
+    <section id="asientos" class="py-5 text-center">
+      <div class="container">
+        <h2 class="mb-5">Asientos disponibles</h2>
+
+        <div class="row justify-content-center">
+          <!-- Bloque Delante -->
+          <div class="col-md-5 mb-4">
+            <div class="p-3 border rounded-4 shadow-sm">
+              <div class="row g-2 justify-content-center">
+                <!-- Fila de botones -->
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A1</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A2</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A3</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A4</button></div>
+
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B1</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B2</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B3</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B4</button></div>
+
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">C1</button></div>
+                <div class="col-3"><button class="btn btn-outline-primary w-100">C2</button></div>
+                <div class="col-3"><button class="btn btn-outline-primary w-100">C3</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">C4</button></div>
+              </div>
+              <h5 class="mt-3">Delante</h5>
+            </div>
+          </div>
+
+          <!-- Bloque Atrás -->
+          <div class="col-md-5 mb-4">
+            <div class="p-3 border rounded-4 shadow-sm">
+              <div class="row g-2 justify-content-center">
+                <!-- Fila de botones -->
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A1</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A2</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A3</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">A4</button></div>
+
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B1</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B2</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B3</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">B4</button></div>
+
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">C1</button></div>
+                <div class="col-3"><button class="btn btn-outline-primary w-100">C2</button></div>
+                <div class="col-3"><button class="btn btn-outline-primary w-100">C3</button></div>
+                <div class="col-3"><button class="btn btn-outline-secondary w-100">C4</button></div>
+              </div>
+              <h5 class="mt-3">Detras</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botones de acción -->
+        <div class="mt-4">
+          <button class="btn btn-outline-primary px-5">Seleccionar</button>
+          <button class="btn btn-outline-secondary px-5">Actualizar</button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECCIÓN PAQUETES AEROLÍNEAS -->
+    <section id="paquetes" class="my-5 bg-light-blue">
+      <div class="container text-center">
+        <div class="title pt-3 pb-5">
+          <h2 class="position-relative d-inline-block ms-4" id="hotel">Paquetes Hotel + Transfer</h2>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <div class="col">
+            <div class="card shadow-sm">
+              <img src="img/destino1.jpeg" class="card-img-top paquete-img" alt="Buenos Aires a Ushuaia">
+              <div class="card-body">
+                <h5 class="card-title">Buenos Aires → Ushuaia</h5>
+                <p class="card-text text-secondary"><span class="id">Aerolíneas Argentinas</span> - Salida: 12/12 09:30
+                  a.m.</p>
+                <p class="card-text">Disfrutá el fin del mundo con este paquete completo: vuelo, hotel 3★ y transfer
+                  incluido. ¡Viví Ushuaia con todo el confort!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card shadow-sm">
+              <img src="img/destino2.jpg" class="card-img-top paquete-img" alt="Córdoba a Bariloche">
+              <div class="card-body">
+                <h5 class="card-title">Córdoba → Bariloche</h5>
+                <p class="card-text text-secondary"><span class="id">Aerolíneas Argentinas</span> - Salida: 20/12 07:45
+                  a.m.</p>
+                <p class="card-text">Escapate al sur argentino con este paquete exclusivo. Incluye vuelo directo,
+                  alojamiento y traslado al hotel.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card shadow-sm">
+              <img src="img/destino3.jpeg" class="card-img-top paquete-img" alt="Buenos Aires a Iguazú">
+              <div class="card-body">
+                <h5 class="card-title">Buenos Aires → Iguazú</h5>
+                <p class="card-text text-secondary"><span class="id">Aerolíneas Argentinas</span> - Salida: 5/1 10:15
+                  a.m.</p>
+                <p class="card-text">Visitá una de las maravillas naturales del mundo con vuelo, hotel y traslado
+                  incluidos. ¡Ideal para disfrutar en pareja!</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card shadow-sm">
+              <img src="img/destino4.jpeg" class="card-img-top paquete-img" alt="Mendoza a Salta">
+              <div class="card-body">
+                <h5 class="card-title">Mendoza → Salta</h5>
+                <p class="card-text text-secondary"><span class="id">Aerolíneas Argentinas</span> - Salida: 15/1 08:20
+                  a.m.</p>
+                <p class="card-text">Viví la cultura del norte con este paquete todo incluido. Vuelo, estadía y transfer
+                  para que disfrutes sin preocupaciones.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAQUETES AEROLÍNEAS -->
+
+
+<!-- BENEFICIOS AEROLÍNEAS CLUB -->
+<section id="beneficios-aerolineas" class="py-5 text-center">
+  <div class="title pt-3 pb-5">
+    <h2 class="position-relative d-inline-block ms-4" id="beneficios">Beneficios Aerolíneas Club</h2>
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4">
+        <!-- Millas y recompensas -->
+        <div class="mb-4">
+          <i class="fas fa-plane-departure fa-4x text-primary mb-3"></i>
+          <h3>Millas y Recompensas</h3>
+          <p class="text-muted">
+            Sumá millas en cada vuelo y canjealas por pasajes, upgrades o productos exclusivos.
+            Mientras más viajás, más beneficios obtenés con el programa Aerolíneas Plus.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <!-- Prioridad y confort -->
+        <div class="mb-4">
+          <i class="fas fa-crown fa-4x text-primary mb-3"></i>
+          <h3>Prioridad y Confort</h3>
+          <p class="text-muted">
+            Accedé a embarque prioritario, check-in preferencial y salas VIP.
+            Disfrutá de una experiencia de vuelo más rápida, cómoda y exclusiva.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <!-- Descuentos y experiencias -->
+        <div class="mb-4">
+          <i class="fas fa-gift fa-4x text-primary mb-3"></i>
+          <h3>Descuentos y Experiencias</h3>
+          <p class="text-muted">
+            Aprovechá descuentos en hoteles, alquileres de autos y paquetes turísticos.
+            Viví experiencias únicas en cada destino con beneficios pensados para vos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- FIN BENEFICIOS AEROLÍNEAS CLUB -->
+
+  </main>
+
+
+
+  <!-- FOOTER -->
+  <footer class="bg-white text-dark text-center text-md-start py-4 border-top">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Izquierda -->
+        <div class="col-md-4 mb-3 mb-md-0 text-center text-md-start">
+          <p class="mb-0">@ Aerolíneas <span class="id">Argentinas 2025</span></p>
+        </div>
+
+        <!-- Centro (redes sociales) -->
+        <div class="col-md-4 mb-3 mb-md-0 d-flex justify-content-center">
+          <a href="https://www.facebook.com/aerolineas.argentinas/" class="btn rounded-3 mx-2 px-3 py-2">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://x.com/Aerolineas_AR" class="btn mx-3 px-3 py-2">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://www.instagram.com/aerolineas_argentinas/" class="btn rounded-3 mx-2 px-3 py-2">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+
+
+        <!-- Derecha -->
+        <div class="col-md-4 text-center text-md-end">
+          <p class="mb-1">aerolineas@gmail.com</p>
+          <p class="mb-1">1194-234232</p>
+          <a href="#" class="text-dark text-decoration-none fw-semibold">Trabajá con nosotros</a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- FIN FOOTER -->
+
+  <!-- BOOTSTRAP JS -->
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+  <script src="https://kit.fontawesome.com/xxxxxxxxxx.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
